@@ -1,0 +1,10 @@
+{
+  "domain": "umr_ultra",
+  "name": "UMR Ultra",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/cavehamster/umr-ultra-ha",
+  "iot_class": "local_polling",
+  "codeowners": [],
+  "requirements": []
+}

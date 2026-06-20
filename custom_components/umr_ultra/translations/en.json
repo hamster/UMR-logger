@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UMR Ultra",
+        "description": "Connect to the UMR Ultra local portal.",
+        "data": {
+          "host": "Host / IP address",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the UMR Ultra.",
+      "invalid_auth": "Invalid password.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This UMR Ultra is already configured."
+    }
+  }
+}
